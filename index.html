@@ -1,0 +1,280 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0891b2">
+
+<title>تطبيق المعمل</title>
+<link rel="stylesheet" href="bg.css"><link rel="stylesheet" href="slider.css"><link rel="stylesheet" href="slider2.css"><style>:root{--c1:#0f766e;--c2:#0891b2;--c3:#f59e0b}*{box-sizing:border-box}body{margin:0;font-family:system-ui,"Segoe UI",Tahoma,Arial,sans-serif;background:#f4f9f9;color:#12303a;padding-bottom:70px}
+.top{display:flex;gap:12px;align-items:center;background:linear-gradient(120deg,var(--c1),var(--c2));border-bottom:4px solid var(--c3);color:#fff;padding:14px 16px}.top h1{margin:0;font-size:20px}.top small{opacity:.85}
+.logo{width:42px;height:42px;border-radius:12px;background:#fff;color:var(--c1);display:grid;place-items:center;font-size:26px;font-weight:700}
+.banner{background:#fff4d6;color:#6b4e00;padding:8px 16px;font-size:13px}
+main{max-width:640px;margin:0 auto;padding:16px}
+.tabs{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #d4e5e5}
+.tabs a{flex:1;text-align:center;padding:14px 4px;color:#4a6166;text-decoration:none;font-size:14px}.tabs a.on{color:var(--c1);font-weight:700;border-top:3px solid var(--c1);margin-top:-1px}
+.card{background:#fff;border:1px solid #d4e5e5;border-radius:14px;padding:14px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.big{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid #d4e5e5;border-radius:14px;padding:18px 10px;text-align:center;font-weight:700}
+.big span{display:block;margin-bottom:6px}.big svg{display:block;margin:0 auto}
+.btn{display:block;width:100%;border:0;border-radius:12px;padding:14px;font-size:16px;font-weight:700;background:linear-gradient(120deg,var(--c1),var(--c2));color:#fff;text-align:center;text-decoration:none;cursor:pointer;margin-top:10px}
+.btn.wa{background:linear-gradient(120deg,var(--c3),#ff8f00);color:#12303a}.btn.yt{background:linear-gradient(120deg,#ff1f4b,#c4302b);color:#fff}.btn.alt{background:#fff;color:var(--c1);border:2px solid var(--c1)}
+input,select,textarea{width:100%;padding:12px;font-size:16px;border:1px solid #bcd6d6;border-radius:10px;margin:4px 0 10px;font-family:inherit;background:#fff}
+label{font-size:14px;font-weight:600}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:10px 0;border-bottom:1px solid #e6f0f0}.row:last-child{border:0}
+.price{font-weight:700;color:var(--c1);white-space:nowrap}.cat{font-size:12px;color:#6a858a}
+.chips{display:flex;gap:6px;overflow-x:auto;padding-bottom:8px}.chip{flex:none;border:1px solid #bcd6d6;background:#fff;border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer}.chip.on{background:var(--c1);color:#fff;border-color:var(--c1)}
+.add{border:1px solid var(--c1);color:var(--c1);background:#fff;border-radius:8px;padding:6px 10px;cursor:pointer}.add.on{background:var(--c1);color:#fff}
+.qwrap{position:relative}.qwrap input{padding-left:46px}.arn{font-size:14px;color:var(--c1);font-weight:600}
+.qx{position:absolute;left:8px;top:12px;width:30px;height:30px;border-radius:50%;border:1px solid #bcd6d6;background:#fff;color:var(--c2);font-size:15px;cursor:pointer;padding:0;line-height:1}.sel .acts{display:flex;gap:12px;align-items:center}.sel button{border:2px solid #ffd54a;background:transparent;color:#ffd54a;border-radius:8px;padding:6px 12px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}
+.sel{position:sticky;bottom:64px;background:var(--c1);color:#fff;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.sel a{color:#fff;font-weight:700}
+.preview{width:100%;border-radius:12px;margin-top:8px}.note{font-size:13px;color:#4a6166}.err{color:#b3261e;font-size:14px}
+
+.logo{color:var(--c2)}.tabs a.on{color:var(--c2);border-top-color:var(--c3)}
+.big svg{stroke:var(--c2)}.big:nth-child(even) svg{stroke:var(--c1)}.big{border-color:var(--c3);border-width:2px}
+.sel{background:linear-gradient(120deg,var(--c1),var(--c2))}.sel a{color:#ffd54a}
+.add{border-color:var(--c2);color:var(--c2)}.add.on{background:var(--c2);color:#fff}
+.btn.pick{margin-top:8px}.btn.alt2{background:linear-gradient(120deg,var(--c2),#ff6bb5)}
+.steps{padding-right:20px;padding-left:0;font-size:14px;line-height:1.8;margin:8px 0}
+.warnbox{background:#fff4d6;border:2px solid var(--c3);border-radius:10px;padding:10px;font-size:14px;margin:8px 0}
+.ok{color:#2e7d32;font-size:14px;margin:6px 0}.err{line-height:1.7}
+.btn.alt{color:var(--c1);border-color:var(--c1);background:#fff}
+
+.numbox{background:#fff7e0;border:2px solid var(--c3);border-radius:12px;padding:10px;text-align:center;margin:10px 0}.numbox b{display:block;font-size:24px;color:var(--c1);letter-spacing:1px;margin:4px 0}.btn.copy{margin-top:6px;padding:10px}
+body::before{content:'';position:fixed;top:0;left:0;right:0;bottom:0;z-index:-1;background-size:cover;background-position:center}
+.top img.lg{width:48px;height:48px;border-radius:50%;background:#fff;border:2px solid var(--c3)}
+.hero{display:flex;gap:12px;align-items:center}
+.hero2{position:relative;height:300px;border-radius:18px;overflow:hidden;border:2px solid var(--c3);box-shadow:0 6px 18px rgba(15,118,110,.35);margin:0 0 12px}
+.hero2 i{position:absolute;inset:0;background-size:cover;background-position:center 22%;opacity:0;animation:f4 24s ease-in-out infinite}
+.hero2 i.b{animation-delay:-18s}
+.hero2 i.c{animation-delay:-12s}
+.hero2 i.d{animation-delay:-6s}
+@keyframes f4{0%{opacity:0}4%,25%{opacity:1}29%,100%{opacity:0}}
+.hero2 .sheen{position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.38) 48%,rgba(255,255,255,.06) 54%,transparent 72%);transform:translateX(-130%);animation:sheen 6s ease-in-out infinite;pointer-events:none}
+@keyframes sheen{0%{transform:translateX(-130%)}55%,100%{transform:translateX(130%)}}.hero img{width:72px;height:72px;border-radius:50%;border:3px solid var(--c3)}
+body{background:#f4f9f9}
+.sharebtn{background:linear-gradient(120deg,var(--c3),#ff8f00);color:#12303a;font-size:18px;padding:16px;box-shadow:0 4px 12px rgba(245,179,1,.45)}.stars{display:flex;gap:6px;justify-content:center;margin:12px 0;direction:ltr}.star{background:none;border:0;padding:2px;cursor:pointer}.star svg{fill:#fff;stroke:var(--c3);stroke-width:1.6}.star.on svg{fill:var(--c3)}</style>
+<meta name="description" content="تطبيق المعمل - أسعار التحاليل وحجز المعاد وإرسال الروشتة واتساب">
+<script>window.addEventListener("beforeinstallprompt",function(e){e.preventDefault();window.__dip=e;try{window.dispatchEvent(new Event("dipready"))}catch(_){}});</script>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="تطبيق المعمل">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" sizes="192x192" href="data:image/png;base64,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">
+<style>
+#installBar{display:flex;gap:10px;align-items:center;background:linear-gradient(120deg,var(--c1),var(--c2));color:#fff;padding:10px 14px;font-size:14px;border-bottom:3px solid var(--c3)}
+#installBar[hidden]{display:none}
+#installBar span{flex:1 1 calc(100% - 44px);line-height:1.7}
+#installBar svg{vertical-align:-4px}
+#installBtn{background:var(--c3);color:#12303a;border:0;border-radius:10px;padding:9px 18px;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}
+#guide{position:fixed;inset:0;z-index:99999;background:rgba(18,48,58,.78);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:14px}#guide[hidden]{display:none}.gbox{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:16px;border:3px solid var(--c3);color:#12303a;font-size:15px;line-height:1.8}.gbox h2{margin:0 0 6px;font-size:19px;color:var(--c1)}.gbox ol{margin:6px 0;padding:0;list-style:none}.gbox li{margin:6px 0}.gbox li b:first-child{color:var(--c2)}.gbox .gw{background:#fff4d6;border-radius:10px;padding:8px 10px;font-size:14px;margin:8px 0}.gbox button{display:block;width:100%;margin-top:8px;border:0;border-radius:12px;padding:13px;font-weight:700;font-size:16px;font-family:inherit;cursor:pointer;background:linear-gradient(120deg,var(--c1),var(--c2));color:#fff}#guideCopy{background:#fff;color:var(--c1);border:2px solid var(--c1)}#installBtn{font-size:17px;padding:11px 26px}#installStrip{text-align:center;padding:6px 10px;background:#fff}#installStrip button{background:none;border:2px solid var(--c1);color:var(--c1);border-radius:10px;padding:7px 16px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer}#installApk{background:#fff;color:var(--c1);border:0;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px;font-family:inherit;cursor:pointer;white-space:nowrap}#guideApk{background:var(--c3)!important;color:#12303a!important}#installCopy,#installOpen{background:#fff;color:var(--c1);border:0;border-radius:10px;padding:9px 12px;font-weight:700;font-size:14px;font-family:inherit;text-decoration:none;cursor:pointer;white-space:nowrap}#installBar{flex-wrap:wrap}#installBar [hidden]{display:none}#installX{background:none;border:0;color:#fff;font-size:22px;padding:2px 8px;font-family:inherit;cursor:pointer;line-height:1}
+</style>
+</head>
+<body>
+<header class="top"><img class="lg" id="labLogo" alt="شعار المعمل" src="data:image/png;base64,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"><div><h1 id="labName">تطبيق المعمل</h1><small id="labTag">تحاليل بدقة وراحة</small></div></header>
+<div class="banner" id="sampleBanner" hidden>الأسعار المعروضة تقريبية، والسعر النهائي يؤكده المعمل.</div>
+<div id="installBar" hidden>
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+<span id="installText"></span>
+<button id="installBtn" type="button" hidden>تثبيت</button>
+<button id="installApk" type="button" hidden>تحميل التطبيق (APK)</button>
+<button id="installCopy" type="button" hidden>انسخ الرابط</button>
+<a id="installOpen" hidden>افتح في كروم</a>
+<button id="installX" type="button" aria-label="إغلاق">×</button>
+</div>
+<div id="guide" hidden><div class="gbox"><h2>طريقة تثبيت التطبيق</h2><div id="guideBody"></div><button id="guideApk" type="button" hidden>تحميل التطبيق (APK)</button><button id="guideCopy" type="button" hidden>انسخ الرابط</button><button id="guideClose" type="button">تمام، فهمت</button></div></div>
+<div id="installStrip"><button id="installAgain" type="button">ثبّت التطبيق على موبايلك (مجاني)</button></div>
+<main id="view"></main>
+<nav class="tabs" id="tabs">
+<a href="#/" data-r="/">الرئيسية</a><a href="#/prices" data-r="/prices">الأسعار</a><a href="#/book" data-r="/book">حجز</a><a href="#/rx" data-r="/rx">الروشتة</a><a href="#/contact" data-r="/contact">اتصل</a>
+</nav>
+<script src="lab-config.js"></script><script src="tests.js"></script><script src="activation.js"></script><script>(function(){var L=window.LAB||{},C=L.colors||{},st=document.documentElement.style;if(C.primary)st.setProperty("--c1",C.primary);if(C.secondary)st.setProperty("--c2",C.secondary);if(C.accent)st.setProperty("--c3",C.accent);if(L.name)document.title=L.name;var hn=document.getElementById("labName");if(hn&&L.name)hn.textContent=L.name;var ht=document.getElementById("labTag");if(ht&&L.tagline)ht.textContent=L.tagline;var at=document.querySelector('meta[name="apple-mobile-web-app-title"]');if(at&&L.shortName)at.content=L.shortName;var tc=document.querySelector('meta[name="theme-color"]');if(tc&&C.secondary)tc.content=C.secondary;if(L.logo){var lg=document.getElementById("labLogo");if(lg)lg.src=L.logo;}if(L.goatcounter){var s=document.createElement("script");s.setAttribute("data-goatcounter","https://"+L.goatcounter+".goatcounter.com/count");s.async=true;s.src="https://gc.zgo.at/count.js";document.body.appendChild(s);}})();</script><script>(function(){
+const L=window.LAB,T=window.TESTS,$=s=>document.querySelector(s);
+const view=$('#view');
+if(window.PRICES_ARE_SAMPLE)$('#sampleBanner').hidden=false;
+const state={q:'',cat:'الكل',sel:new Set(JSON.parse(safeGet('sel')||'[]')),rxFile:null};
+function safeGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function safeSet(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function waLink(text){return 'https://wa.me/'+L.waNumber+(text?'?text='+encodeURIComponent(text):'')}
+function priceText(p){return p==null?'اسأل المعمل':p+' جنيه'}
+function chosen(){return T.filter(t=>state.sel.has(t.id))}
+function total(){return chosen().reduce((a,t)=>a+(t.price||0),0)}
+function testsMsg(){const c=chosen();return c.length?'\nالتحاليل المطلوبة:\n'+c.map(t=>'- '+t.name+(t.price!=null?' ('+t.price+' جنيه)':'')).join('\n')+'\nالإجمالي التقريبي: '+total()+' جنيه':''}
+function prep(file){return new Promise((res,rej)=>{const img=new Image();const u=URL.createObjectURL(file);img.onload=()=>{const m=1600,k=Math.min(1,m/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*k);c.height=Math.round(img.height*k);c.getContext('2d').drawImage(img,0,0,c.width,c.height);c.toBlob(b=>{if(!b)return rej();res(new File([b],'roshta-'+Date.now()+'.jpg',{type:'image/jpeg'}))},'image/jpeg',0.85);URL.revokeObjectURL(u)};img.onerror=()=>rej();img.src=u})}
+function pngBlob(f){return new Promise((res,rej)=>{const i=new Image();i.onload=()=>{const c=document.createElement('canvas');c.width=i.width;c.height=i.height;c.getContext('2d').drawImage(i,0,0);c.toBlob(b=>b?res(b):rej())};i.onerror=rej;i.src=URL.createObjectURL(f)})}
+const routes={
+'/':()=>`<div class="hero2" aria-label="صور المعمل"><i class="sl-a"></i><i class="sl-b b"></i><i class="sl-c c"></i><i class="sl-d d"></i><div class="sheen"></div></div><div class="card hero"><img alt="" src="${document.querySelector('.top img').src}"><div><b>أهلاً بيك في ${L.name}</b><p class="note">اعرف سعر أي تحليل، احجز موعد، ابعت الروشتة، أو كلمنا على واتساب.</p></div></div>
+<div class="grid"><a class="big" href="#/prices"><span><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M8 15h8"/></svg></span>أسعار التحاليل</a><a class="big" href="#/book"><span><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></span>احجز موعد</a><a class="big" href="#/rx"><span><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="4"/></svg></span>ابعت الروشتة</a><a class="big" href="${waLink('السلام عليكم، عايز أستفسر من '+L.name)}" target="_blank" rel="noopener"><span><svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="#0891b2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.7 7L4 20l1.2-4.6A8 8 0 1 1 21 12z"/></svg></span>واتساب</a></div>
+<button class="btn sharebtn" id="shareapp" type="button"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:middle;margin-inline-end:8px"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg>شارك التطبيق مع أصحابك وأهلك</button><div class="ok" id="sharemsg"></div><a class="btn alt" href="#/feedback">قيّم المعمل وشاركنا رأيك</a><a class="btn alt" href="tel:${L.phone}">اتصل ${L.phone}</a><a class="btn yt" href="${L.youtube||'#'}" target="_blank" rel="noopener"${L.youtube?'':' style="display:none"'}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:middle;margin-inline-end:8px"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5l4.5 2.5-4.5 2.5z" fill="currentColor" stroke="none"/></svg>قناتنا على يوتيوب</a>`,
+'/prices':()=>{
+ return `<div class="qwrap"><input id="q" type="search" placeholder="ابحث بالعربي أو بالإنجليزي..." value="${esc(state.q)}" autocomplete="off"><button type="button" class="qx" id="qx" aria-label="مسح البحث" ${state.q.trim()?'':'hidden'}>✕</button></div>
+<div class="card" id="list"></div><div id="selbar"></div>`},
+'/book':()=>`<div class="card"><label>الاسم</label><input id="bn" placeholder="اسمك"><label>التاريخ</label><input id="bd" type="date"><label>الساعة المناسبة (${L.hoursText||'المعمل مفتوح من 8 صباحًا حتى 10 مساءً'}${L.closedDay==null?'':'، و'+(L.closedDayName||'الجمعة')+' إجازة'})</label><select id="bt"></select>
+<label>ملاحظات (اختياري)</label><textarea id="bnote" rows="2" placeholder="مثال: تحليل صائم، زيارة منزلية..."></textarea>
+<div class="note" id="btests"></div><div class="err" id="berr"></div><a class="btn wa" id="bsend" href="#">أرسل طلب الحجز على واتساب</a></div>`,
+'/rx':()=>`<div class="card"><b>ابعت الروشتة للمعمل</b>
+<div class="warnbox" id="inapp" hidden>أنت فاتح التطبيق من داخل تطبيق تاني. افتح الرابط من متصفح الموبايل (Chrome أو Safari) عشان الإرسال يشتغل.</div>
+<div class="numbox"><div>رقم المعمل على واتساب</div><b dir="ltr" id="rxnum">${L.phone}</b><button class="btn alt copy" id="rxcopy" type="button">نسخ الرقم</button><div class="ok" id="rxcopied"></div></div>
+<ol class="steps"><li>صوّر الروشتة أو اختارها من المعرض.</li><li>اضغط "شارك على واتساب".</li><li>اختار <b>واتساب</b> من القايمة، وبعدها دوّر على <b>${L.name}</b> (${L.phone}) أو الصق الرقم في البحث.</li><li>لو الرقم مش محفوظ عندك: اضغط "افتح محادثة واتساب المعمل" وضيف الصورة بنفسك من علامة المشبك.</li></ol>
+<label class="btn pick" for="rxcam">صوّر الروشتة</label><input id="rxcam" type="file" accept="image/*" capture="environment" hidden>
+<label class="btn pick alt2" for="rxgal">اختار من المعرض</label><input id="rxgal" type="file" accept="image/*" hidden>
+<img id="rxp" class="preview" alt="" hidden>
+<div class="err" id="rxerr"></div><div class="ok" id="rxok"></div>
+<button class="btn wa" id="rxs" type="button">شارك على واتساب</button>
+<a class="btn alt" id="rxopen" href="${waLink('السلام عليكم، هبعتلكم صورة الروشتة من تطبيق '+L.name)}" target="_blank" rel="noopener">افتح محادثة واتساب المعمل</a>
+<a class="btn alt" id="rxsave" href="#" download="roshta.jpg" hidden>حفظ الصورة على الموبايل</a>
+<p class="note">الصورة بتفضل على موبايلك ومبتترفعش على أي سيرفر. موقع الويب مش بيقدر يرفقها في واتساب لوحده، عشان كده الخطوات دي.</p></div>`,
+'/feedback':()=>`<div class="card"><b>رأيك يهمنا</b><p class="note">اختار عدد النجوم واكتب رأيك. هيتجهز لك رسالة واتساب للمعمل، وانت اللي بتضغط إرسال. مفيش حاجة بتتخزن على أي سيرفر.</p><div class="stars" id="stars" role="radiogroup" aria-label="التقييم">${[1,2,3,4,5].map(n=>`<button type="button" class="star" data-n="${n}" aria-label="${n} من 5"><svg viewBox="0 0 24 24" width="40" height="40"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg></button>`).join('')}</div><div class="note" id="starlbl"></div><label>رأيك (اختياري)</label><textarea id="fbtxt" rows="4" placeholder="اكتب تجربتك مع المعمل..."></textarea><label>اسمك (اختياري)</label><input id="fbname" placeholder="ممكن تسيبه فاضي"><div class="err" id="fberr"></div><a class="btn wa" id="fbsend" href="#">أرسل التقييم على واتساب</a></div>`,
+'/contact':()=>`<div class="card"><b>${L.name}</b><p dir="ltr">${L.phone}</p>${L.landline?'<p>خط أرضي: <b dir="ltr">'+L.landline+'</b></p>':''}${L.hoursText?'<p class="note">'+L.hoursText+'</p>':''}${(L.branches&&L.branches.length)?'<b>الفروع</b>'+L.branches.map(function(b){return '<p class="note" style="margin:4px 0">'+esc(b)+'</p>'}).join(''):''}</div><a class="btn" href="tel:${L.phone}">اتصال هاتفي</a><a class="btn wa" href="${waLink('السلام عليكم، عايز أستفسر من '+L.name)}" target="_blank" rel="noopener">راسلنا على واتساب</a><a class="btn yt" href="${L.youtube||'#'}" target="_blank" rel="noopener"${L.youtube?'':' style="display:none"'}><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="vertical-align:middle;margin-inline-end:8px"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.5l4.5 2.5-4.5 2.5z" fill="currentColor" stroke="none"/></svg>قناتنا على يوتيوب</a><button class="btn sharebtn" id="shareapp" type="button">شارك التطبيق</button><div class="ok" id="sharemsg"></div><a class="btn alt" href="#/feedback">قيّم المعمل</a><a class="btn alt" href="#/lab" style="opacity:.85">صفحة المعمل (للعاملين)</a>`,
+'/lab':()=>`<div class="card" id="labgate"><b>صفحة المعمل</b><p class="note">جارِ التحميل...</p></div>`
+};
+function selbarHtml(){const n=state.sel.size;return n?`<div class="sel"><span>${n} تحليل · ${total()} جنيه</span><span class="acts"><button type="button" id="clr">بحث جديد</button><a href="#/book">احجز</a></span></div>`:''}
+const normAr=s=>(s||'').replace(/[\u064B-\u0652\u0670\u0640]/g,'').replace(/[\u0623\u0625\u0622\u0671]/g,'\u0627').replace(/\u0629/g,'\u0647').replace(/\u0649/g,'\u064A');
+function renderList(){const qRaw=state.q.trim(),q=qRaw.toLowerCase();
+ const qx=document.getElementById('qx');if(qx)qx.hidden=!qRaw;
+ if(!qRaw){$('#list').innerHTML='<p class="note">اكتب أول حرف من اسم التحليل بالعربي أو الإنجليزي وهيظهر لك سعره على طول.</p>';$('#selbar').innerHTML=selbarHtml();return}
+ const isAr=/[\u0600-\u06FF]/.test(qRaw),qa=normAr(qRaw);
+ if(isAr&&!qa){$('#list').innerHTML='<p class="note">اكتب أول حرف من اسم التحليل بالعربي أو الإنجليزي وهيظهر لك سعره على طول.</p>';$('#selbar').innerHTML=selbarHtml();return}
+ let rows=T.filter(t=>{
+  if(state.cat!=='الكل'&&t.cat!==state.cat)return false;
+  if(!isAr)return t.name.trim().toLowerCase().startsWith(q);
+  const qw=qa.split(/[\s\u060C,;\-\u2013()\/]+/).filter(Boolean);
+  const words=[t.name,t.ar,t.alt].flatMap(f=>normAr(f).split(/[\s\u060C,;\-\u2013()\/]+/)).filter(Boolean);
+  return qw.every(w=>words.some(x=>x.startsWith(w)))});
+ if(isAr&&rows.length>1){const qw=qa.split(/[\s\u060C,;\-\u2013()\/]+/).filter(Boolean);
+  if(qw.length>1){const ph=rows.filter(t=>[t.name,t.ar,t.alt].some(f=>{const ws=normAr(f).split(/[\s\u060C,;\-\u2013()\/]+/).filter(Boolean);
+   for(let i=0;i+qw.length<=ws.length;i++){let ok=true;for(let j=0;j<qw.length;j++)if(!ws[i+j].startsWith(qw[j])){ok=false;break}
+   if(ok)return true}
+   return false}));
+   if(ph.length)rows=ph}}
+ $('#list').innerHTML=rows.length?rows.map(t=>`<div class="row"><div><div dir="auto">${esc(t.name)}</div>${t.ar?`<div class="arn" dir="rtl">${esc(t.ar)}</div>`:''}<div class="cat" dir="auto">${t.cat?'العينة: '+esc(t.cat):''}</div></div><div><span class="price">${priceText(t.price)}</span> <button type="button" class="add ${state.sel.has(t.id)?'on':''}" data-id="${t.id}">${state.sel.has(t.id)?'✓':'+'}</button></div></div>`).join(''):'<p class="note">مفيش تحليل بالاسم ده. اسأل المعمل على واتساب.</p>';
+ $('#selbar').innerHTML=selbarHtml();}
+function shareApp(){const url=location.href.split('#')[0];const text='جرّب تطبيق '+L.name+': أسعار التحاليل، حجز موعد، وإرسال الروشتة من الموبايل.';
+ const m=document.getElementById('sharemsg');
+ if(navigator.share){navigator.share({title:L.name,text:text,url:url}).catch(()=>{});return}
+ const full=text+' '+url;
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(full).then(()=>{m.textContent='تم نسخ الرابط. الصقه في أي تطبيق وابعته.'}).catch(()=>{m.textContent=full})}else{m.textContent=full}}
+function bind(r){
+ if(r==='/'||r==='/contact'){const b=document.getElementById('shareapp');if(b)b.onclick=shareApp}
+ if(r==='/lab'){var lg=document.getElementById('labgate');if(lg&&window.LABACT_GATE)window.LABACT_GATE(lg)}
+ if(r==='/feedback'){let n=0;const lbl=['','سيئ','مقبول','جيد','جيد جدًا','ممتاز'];
+  document.querySelectorAll('#stars .star').forEach(b=>b.onclick=()=>{n=+b.dataset.n;document.getElementById('fberr').textContent='';document.querySelectorAll('#stars .star').forEach(x=>x.classList.toggle('on',+x.dataset.n<=n));document.getElementById('starlbl').textContent=n+' من 5 - '+lbl[n]});
+  document.getElementById('fbsend').onclick=e=>{if(!n){e.preventDefault();document.getElementById('fberr').textContent='اختار عدد النجوم الأول.';return}
+   document.getElementById('fberr').textContent='';const t=document.getElementById('fbtxt').value.trim(),nm=document.getElementById('fbname').value.trim();
+   const msg='السلام عليكم، تقييمي عن '+L.name+': '+'★'.repeat(n)+'☆'.repeat(5-n)+' ('+n+' من 5)'+(t?'\nرأيي: '+t:'')+(nm?'\nالاسم: '+nm:'');
+   e.target.href=waLink(msg);e.target.target='_blank';e.target.rel='noopener'}}
+ if(r==='/prices'){$('#q').oninput=e=>{state.q=e.target.value;renderList()};
+  $('#qx').onclick=()=>{state.q='';$('#q').value='';renderList();$('#q').focus()};
+  $('#selbar').onclick=e=>{if(!e.target.closest('#clr'))return;state.sel.clear();safeSet('sel','[]');state.q='';$('#q').value='';renderList()};
+  $('#list').onclick=e=>{const b=e.target.closest('.add');if(!b)return;const id=+b.dataset.id;state.sel.has(id)?state.sel.delete(id):state.sel.add(id);safeSet('sel',JSON.stringify([...state.sel]));renderList()};renderList()}
+ if(r==='/book'){const pad=n=>String(n).padStart(2,'0'),nw=new Date(),today=nw.getFullYear()+'-'+pad(nw.getMonth()+1)+'-'+pad(nw.getDate());$('#bd').min=today;
+  const hl=h=>{const ap=h<12?'صباحًا':(h<15?'ظهرًا':(h<18?'عصرًا':'مساءً')),x=h%12||12;return x+':00 '+ap};
+  const cd=(L.closedDayName||'الجمعة'),isFri=v=>{if(!v)return false;if(L.closedDay==null||L.closedDay<0)return false;const p=v.split('-');return new Date(+p[0],+p[1]-1,+p[2],12).getDay()===L.closedDay};
+  const fillHours=()=>{const bt=$('#bt'),keep=bt.value;if(isFri($('#bd').value)){bt.innerHTML='<option value="">'+cd+' إجازة والمعمل مقفول، اختار يوم تاني</option>';$('#berr').textContent='المعمل مقفول يوم '+cd+'. اختار أي يوم تاني.';return}if($('#berr').textContent.indexOf(cd)>=0)$('#berr').textContent='';const t=$('#bd').value===today,cur=new Date().getHours()*60+new Date().getMinutes();let o='';for(let h=(L.hoursFrom||8);h<=(L.hoursTo||22);h++){if(t&&h*60<=cur)continue;o+='<option>'+hl(h)+'</option>'}
+   bt.innerHTML=o||'<option value="">انتهت مواعيد النهارده، اختار يوم تاني</option>';if(keep&&[...bt.options].some(x=>x.value===keep))bt.value=keep};
+  fillHours();$('#bd').addEventListener('change',fillHours);$('#bd').addEventListener('input',fillHours);
+  $('#btests').innerHTML=chosen().length?'التحاليل المختارة: '+chosen().map(t=>esc(t.name)).join('، ')+' (الإجمالي '+total()+' جنيه)':'لم تختر تحاليل. تقدر تختار من صفحة الأسعار أو تكتبها في الملاحظات.';
+  $('#bsend').onclick=e=>{const n=$('#bn').value.trim(),d=$('#bd').value;if(isFri(d)){e.preventDefault();$('#berr').textContent='المعمل مقفول يوم '+cd+'. اختار أي يوم تاني.';return}if(!n||!d||!$('#bt').value){e.preventDefault();$('#berr').textContent='من فضلك اكتب الاسم واختر التاريخ والساعة.';return}
+   $('#berr').textContent='';const note=$('#bnote').value.trim();
+   const msg=`السلام عليكم، عايز أحجز موعد في ${L.name}.\nالاسم: ${n}\nالتاريخ: ${d}\nالوقت: ${$('#bt').value}`+testsMsg()+(note?'\nملاحظات: '+note:'');
+   e.target.href=waLink(msg);e.target.target='_blank';e.target.rel='noopener'}}
+ if(r==='/rx'){
+  if(/FBAN|FBAV|Instagram|Line\/|; wv\)|WhatsApp/i.test(navigator.userAgent))$('#inapp').hidden=false;
+  const onFile=inp=>{const f=inp.files[0];if(!f)return;$('#rxerr').textContent='';$('#rxok').textContent='جاري تجهيز الصورة...';
+   prep(f).then(j=>{state.rxFile=j;state.rxUrl=URL.createObjectURL(j);const p=$('#rxp');p.src=state.rxUrl;p.hidden=false;const sv=$('#rxsave');sv.href=state.rxUrl;sv.hidden=false;$('#rxok').textContent='الصورة جاهزة. اضغط "شارك على واتساب" واختار '+L.name+'.'}).catch(()=>{$('#rxok').textContent='';$('#rxerr').textContent='معرفناش نقرأ الصورة. جرب تصوّر تاني.'})};
+  $('#rxcopy').onclick=()=>{const n=L.phone,done=()=>{$('#rxcopied').textContent='تم نسخ الرقم '+n};
+   const old=()=>{try{const t=document.createElement('input');t.value=n;document.body.appendChild(t);t.select();t.setSelectionRange(0,99);const ok=document.execCommand('copy');t.remove();ok?done():$('#rxcopied').textContent='انسخ الرقم يدويًا: '+n}catch(e){$('#rxcopied').textContent='انسخ الرقم يدويًا: '+n}};
+   if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(n).then(done).catch(old);else old()};
+  $('#rxcam').onchange=e=>onFile(e.target);$('#rxgal').onchange=e=>onFile(e.target);
+  $('#rxs').onclick=()=>{const f=state.rxFile;if(!f){$('#rxerr').textContent='صوّر الروشتة الأول أو اختارها من المعرض.';return}
+   const text='السلام عليكم، دي صورة الروشتة من تطبيق '+L.name;let canShare=false;
+   try{canShare=!!(navigator.share&&navigator.canShare&&navigator.canShare({files:[f]}))}catch(e){}
+   if(canShare){navigator.share({files:[f],text}).then(()=>{$('#rxerr').textContent='';$('#rxok').textContent='تأكد إنك اخترت '+L.name+' ('+L.phone+') وضغطت إرسال.'}).catch(e=>{if(e&&e.name==='AbortError')return;fallback('المشاركة المباشرة مش شغالة على جهازك.')});return}
+   fallback('جهازك مش بيدعم المشاركة المباشرة للصور.')};
+  function fallback(why){$('#rxok').textContent='';$('#rxerr').innerHTML=why+' اتبع الخطوات: 1) اضغط "حفظ الصورة على الموبايل". 2) اضغط "افتح محادثة واتساب المعمل". 3) في المحادثة اضغط المشبك واختار الصورة وابعتها.';
+   try{if(navigator.clipboard&&window.ClipboardItem)navigator.clipboard.write([new ClipboardItem({'image/png':pngBlob(state.rxFile)})]).catch(()=>{})}catch(e){}
+   $('#rxsave').scrollIntoView({behavior:'smooth',block:'center'})}
+ }
+}
+function render(){const r=(location.hash.replace('#','')||'/');const f=routes[r]||routes['/'];const k=routes[r]?r:'/';
+ document.body.className='bg-'+({'/':'home','/prices':'prices','/book':'book','/rx':'rx','/contact':'contact','/feedback':'contact','/lab':'contact'}[k]);view.innerHTML=f();document.querySelectorAll('#tabs a').forEach(a=>a.classList.toggle('on',a.dataset.r===k));bind(k);window.scrollTo(0,0)}
+window.addEventListener('hashchange',render);render();
+
+})();
+</script>
+<script>(function(){
+ var LN=(window.LAB&&(window.LAB.shortName||window.LAB.name))||'المعمل';var bar=document.getElementById('installBar'),txt=document.getElementById('installText'),btn=document.getElementById('installBtn'),x=document.getElementById('installX'),cp=document.getElementById('installCopy'),op=document.getElementById('installOpen'),strip=document.getElementById('installStrip'),again=document.getElementById('installAgain');
+ if(!bar)return;
+ var standalone=(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||window.navigator.standalone===true;
+ var ua0=navigator.userAgent||'';
+ if(standalone||/LabAppTemplate/.test(ua0)){strip.hidden=true;return}
+ var ua=navigator.userAgent||'';
+ var isAndroid=/android/i.test(ua);
+ var isIOS=/iphone|ipad|ipod/i.test(ua)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
+ var inApp=/FBAN|FBAV|FB_IAB|FBIOS|Instagram|Messenger|MessengerLite|WhatsApp|Line\/|Snapchat|TikTok|Twitter|; wv\)|GSA\//i.test(ua);
+ var SH='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-3px"><path d="M12 16V4"/><path d="m7 9 5-5 5 5"/><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7"/></svg>';
+ var link=location.origin+location.pathname;
+ var deferred=window.__dip||null;
+ var apk=document.getElementById('installApk'),gapk=document.getElementById('guideApk');
+
+ function show(){bar.hidden=false}
+ var ov=document.getElementById('guide');
+ function guide(){
+  var G=document.getElementById('guideBody'),k;
+  var arrow='<svg viewBox="0 0 240 190" width="100%" style="max-width:300px;display:block;margin:6px auto"><rect x="50" y="4" width="140" height="182" rx="18" fill="#fff" stroke="var(--c1)" stroke-width="3"/><rect x="60" y="22" width="120" height="110" rx="6" fill="#f3e6fb"/><rect x="50" y="150" width="140" height="36" rx="0" fill="#eee"/><g stroke="var(--c1)" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M120 176V160"/><path d="m113 166 7-7 7 7"/><path d="M111 168h-3v14h24v-14h-3"/></g><circle cx="120" cy="170" r="16" fill="none" stroke="#0891b2" stroke-width="3"/><path d="M200 120 C185 120 175 150 140 166" stroke="#0891b2" stroke-width="4" fill="none" stroke-linecap="round"/><path d="m148 154-9 13 16 2z" fill="var(--c2)"/></svg>';
+  var sheet='<svg viewBox="0 0 240 120" width="100%" style="max-width:300px;display:block;margin:6px auto"><rect x="30" y="4" width="180" height="112" rx="14" fill="#f2f2f7" stroke="var(--c1)" stroke-width="3"/><rect x="42" y="14" width="156" height="20" rx="5" fill="#fff"/><rect x="42" y="40" width="156" height="20" rx="5" fill="#fff"/><rect x="42" y="66" width="156" height="22" rx="5" fill="#ffe9f4" stroke="#0891b2" stroke-width="3"/><text x="120" y="82" font-size="12" font-weight="700" fill="#12303a" text-anchor="middle">إضافة إلى الشاشة الرئيسية</text><rect x="42" y="94" width="156" height="16" rx="5" fill="#fff"/><path d="M220 30v50" stroke="#0891b2" stroke-width="3"/><path d="m213 72 7 10 7-10" stroke="#0891b2" stroke-width="3" fill="none"/></svg>';
+  var st=function(n,t){return '<li><b>'+n+'</b> '+t+'</li>'};
+  var out='';
+  if(inApp){
+   out='<p class="gw">أنت فاتح التطبيق من داخل فيسبوك/ماسنجر/واتساب، والتثبيت مش بيشتغل من جواهم.</p><ol>'+(isIOS?st('1','اضغط النقط الثلاث أو أيقونة البوصلة واختار «فتح في Safari».')+st('2','لو مش لاقيها: اضغط "انسخ الرابط" تحت وافتح سفاري والصقه.')+st('3','بعدها اضغط هنا تاني واتبع الخطوات.'):st('1','اضغط "افتح في كروم" أو النقط الثلاث واختار «فتح في المتصفح».')+st('2','في كروم اضغط زر «تثبيت».'))+'</ol>'
+  } else if(isIOS){
+   var other=/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/i.test(ua);
+   out=(other?'<p class="gw">أنت فاتح من متصفح غير سفاري. الأضمن إنك تفتح الرابط في Safari (انسخ الرابط من الزر تحت).</p>':'')+'<ol>'+st('1','اضغط زر المشاركة (المربع اللي فيه سهم لفوق) - تحت في النص، أو فوق جنب شريط العنوان.')+'</ol>'+arrow+'<ol start="2">'+st('2','المربع اللي هيفتح: <b>اسحبه لفوق (اسكرول)</b> لحد ما تلاقي «إضافة إلى الشاشة الرئيسية» (Add to Home Screen). هي في القايمة التحتانية بعد النسخ والمفضلة.')+'</ol>'+sheet+'<ol start="3">'+st('3','اضغط عليها ثم «إضافة» فوق على اليمين.')+'</ol><p class="gw">لو مش ظاهرة: اتأكد إنك في Safari مش فاتح من فيسبوك، وإن الصفحة اتحمّلت كاملة، وفي آخر القايمة اضغط «تعديل الإجراءات» وفعّلها.</p>'
+  } else {
+   out='<ol>'+st('1','اضغط النقط الثلاث (⋮) أو الخطوط الثلاثة في المتصفح.')+st('2','اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية» (في سامسونج: «إضافة الصفحة إلى» ثم «الشاشة الرئيسية»).')+st('3','اضغط «تثبيت» أو «إضافة».')+'</ol><p class="gw">لو الخيار مش ظاهر: افتح الرابط في Chrome مش من جوه فيسبوك.</p>'
+  }
+  
+  gapk.hidden=true;
+  G.innerHTML=out;ov.hidden=false;
+  var c2=document.getElementById('guideCopy');c2.hidden=!(inApp||(isIOS&&/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/i.test(ua)));c2.onclick=cp.onclick;
+  window.__dbgGuide=true}
+ document.getElementById('guideClose').onclick=function(){ov.hidden=true};
+
+ function msg(){
+  apk.hidden=true;btn.textContent=isIOS&&!inApp?'شوف الطريقة':'تثبيت';btn.hidden=!(deferred||(isAndroid&&!inApp)||(isIOS&&!inApp));cp.hidden=true;op.hidden=true;
+  if(deferred){txt.textContent='ثبّت تطبيق '+LN+' على موبايلك مجانًا - يفتح بضغطة ويشتغل حتى لو النت ضعيف';return}
+  if(inApp){
+   cp.hidden=false;
+   if(isAndroid){op.hidden=false;op.href='intent://'+location.host+location.pathname+'#Intent;scheme=https;package=com.android.chrome;end';
+    txt.innerHTML='أنت فاتح التطبيق من داخل تطبيق (فيسبوك/ماسنجر/واتساب). عشان تثبّته: اضغط "افتح في كروم"، أو من النقط الثلاث فوق اختار «فتح في المتصفح»، وبعدها «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».'}
+   else{txt.innerHTML='أنت فاتح التطبيق من داخل تطبيق (فيسبوك/ماسنجر/واتساب). افتحه في سفاري: اضغط النقط الثلاث أو أيقونة البوصلة واختار «فتح في Safari»، أو انسخ الرابط والصقه في سفاري. بعدها اضغط زر المشاركة '+SH+' ثم «إضافة إلى الشاشة الرئيسية».'}
+   return}
+  if(isIOS){
+   if(/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/i.test(ua)){cp.hidden=false;txt.innerHTML='على الآيفون التثبيت بيتم من سفاري بس. انسخ الرابط وافتحه في Safari، بعدها اضغط زر المشاركة '+SH+' ثم «إضافة إلى الشاشة الرئيسية».'}
+   else{txt.innerHTML='لتثبيت التطبيق على الآيفون: اضغط زر المشاركة '+SH+' (تحت أو فوق) ثم اختار «إضافة إلى الشاشة الرئيسية» ثم «إضافة».'}
+   return}
+  if(isAndroid){
+   if(/SamsungBrowser/i.test(ua))txt.textContent='لتثبيت التطبيق: اضغط قائمة المتصفح (الخطوط الثلاثة) ثم «إضافة الصفحة إلى» ثم «الشاشة الرئيسية» أو «تثبيت التطبيق».';
+   else if(/Firefox/i.test(ua))txt.textContent='لتثبيت التطبيق: اضغط النقط الثلاث ثم «تثبيت» أو «إضافة إلى الشاشة الرئيسية».';
+   else if(/EdgA/i.test(ua))txt.textContent='لتثبيت التطبيق: اضغط الخطوط الثلاثة ثم «إضافة إلى الهاتف» أو «تثبيت».';
+   else txt.textContent='لتثبيت التطبيق: اضغط النقط الثلاث فوق ثم «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».';
+   return}
+  txt.textContent='لتثبيت التطبيق: من قائمة المتصفح اختار «تثبيت» أو «إضافة إلى الشاشة الرئيسية». الأفضل تفتحه من موبايلك.'
+ }
+ window.addEventListener('dipready',function(){deferred=window.__dip;msg();show()});
+ btn.onclick=function(){if(!deferred){guide();return}deferred.prompt();Promise.resolve(deferred.userChoice).catch(function(){}).then(function(){deferred=null;bar.hidden=true})};
+ cp.onclick=function(){var done=function(){cp.textContent='تم النسخ'};
+  try{if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(link).then(done).catch(old)}else old()}catch(e){old()}
+  function old(){try{var t=document.createElement('input');t.value=link;document.body.appendChild(t);t.select();t.setSelectionRange(0,99);document.execCommand('copy');t.remove();done()}catch(e){cp.textContent=link}}};
+ x.onclick=function(){bar.hidden=true};
+ again.onclick=function(){if(deferred&&!isIOS){btn.onclick();return}guide()};
+ window.addEventListener('appinstalled',function(){bar.hidden=true;strip.hidden=true});
+ msg();show();
+ if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})})}
+})();</script>
+
+</body></html>
